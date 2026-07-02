@@ -1,0 +1,419 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#dfedf8;
+    color:#333;
+}
+
+header{
+
+    background:#1d3557;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 30px;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    box-shadow:0 5px 10px rgba(0,0,0,.3);
+
+}
+
+header h1{
+
+    font-size:20px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+
+    margin-left:25px;
+
+    font-size:18px;
+
+    transition:0.3s;
+
+}
+
+nav a:hover{
+
+    color:#a8dadc;
+
+}
+
+.banner{
+
+    height:900px;
+     width:100%;
+     
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("https://blacknerdproblems.com/wp-content/uploads/2024/01/Frieren-Beyond-Journeys-End-The-first-fellowship.jpg");
+
+    background-size:cover;
+    background-position:30%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.banner-texto{
+
+    color:white;
+    text-align:center;
+
+}
+
+.banner h2{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.banner p{
+
+    font-size:22px;
+
+    margin-bottom:30px;
+
+}
+
+button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#457b9d;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#2c5876;
+
+    transform:scale(1.05);
+
+}
+
+section{
+
+    width:90%;
+
+    margin:auto;
+
+    padding:60px 0;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    color:#1d3557;
+
+    margin-bottom:25px;
+
+    font-size:36px;
+
+}
+
+section p{
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+#personagens{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+.card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    height:430px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.foto{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+    object-position:center;
+
+    opacity:0;
+
+    transition:0.5s;
+
+    filter:brightness(35%);
+
+}
+
+.card:hover .foto{
+
+    opacity:1;
+
+}
+
+.card h3{
+
+    color:#1d3557;
+
+    margin-bottom:15px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.card p{
+
+    margin:8px 0;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.card:hover h3,
+.card:hover p{
+
+    color:white;
+
+}
+
+footer{
+
+    background:#1d3557;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:50px;
+
+}
+
+
+@media(max-width:768px){
+
+header{
+
+    flex-direction:column;
+
+    padding:20px;
+
+}
+
+nav{
+
+    margin-top:15px;
+
+}
+
+.banner{
+
+    height:350px;
+
+}
+
+.banner h2{
+
+    font-size:36px;
+
+}
+
+.banner p{
+
+    font-size:18px;
+
+}
+
+section{
+
+    width:95%;
+
+}
+
+#personagens{
+
+    grid-template-columns:1fr;
+
+}
+
+.card{
+
+    height:400px;
+
+}
+
+}
+
+#onde-assistir{
+
+    width:90%;
+
+    margin:60px auto;
+
+}
+
+.cards-links{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    margin-top:35px;
+
+}
+
+.link-card{
+
+    width:330px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+.link-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.link-card img{
+
+    width:180px;
+
+    height:100px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+
+}
+
+.link-card h3{
+
+    color:#1d3557;
+
+    margin-bottom:15px;
+
+}
+
+.link-card p{
+
+    margin-bottom:25px;
+
+    line-height:1.6;
+
+}
+
+.link-card a{
+
+    display:inline-block;
+
+    background:#457b9d;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px 22px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.link-card a:hover{
+
+    background:#1d3557;
+
+}
